@@ -1,0 +1,192 @@
+[
+  {
+    "id": "sempro-01",
+    "tahap": "Pra-Seminar",
+    "kategori": "Persyaratan Seminar Proposal",
+    "judul": "Berkas Persyaratan Pendaftaran Seminar Proposal Tugas Akhir",
+    "kata_kunci": [
+      "syarat sempro",
+      "persyaratan seminar proposal",
+      "daftar sempro",
+      "jenis bukti",
+      "spp",
+      "acc judul",
+      "lembar pendaftaran",
+      "lembar persetujuan",
+      "draft laporan"
+    ],
+    "konten": "Untuk mendaftar Seminar Proposal Tugas Akhir, mahasiswa wajib melengkapi bukti persyaratan berikut: (1) Bukti ACC Pengajuan Judul Skripsi dari Jurusan; (2) Scan Resi SPP semester berjalan; (3) Lembar Pendaftaran yang sudah ditandatangani; (4) Draft Laporan Proposal Tugas Akhir (dilengkapi Lembar Persetujuan Proposal TA yang diketahui Ketua Jurusan); serta (5) Surat Pernyataan Riset Dosen-Mahasiswa apabila jenis penelitian merupakan penelitian bersama dosen.",
+    "tautan_dokumen": [
+      {
+        "nama": "Folder Dokumen Persyaratan Seminar Proposal (Lembar Persetujuan & Surat Pernyataan Riset)",
+        "url": "https://drive.google.com/drive/folders/1pE9raWXfPCpCBzNoRYhuhtbi4vH26-QQ"
+      }
+    ]
+  },
+  {
+    "id": "sempro-02",
+    "tahap": "Pra-Seminar",
+    "kategori": "Persyaratan Seminar Proposal",
+    "judul": "Ketentuan Surat Pernyataan Penelitian Bersama Dosen dan Mahasiswa",
+    "kata_kunci": [
+      "surat pernyataan riset",
+      "penelitian bersama dosen",
+      "riset dosen mahasiswa",
+      "tanda tangan ketua kk",
+      "syarat riset payung"
+    ],
+    "konten": "Apabila Tugas Akhir merupakan bagian dari penelitian bersama antara dosen dan mahasiswa, mahasiswa wajib melampirkan Surat Pernyataan Penelitian Bersama Dosen dan Mahasiswa baik saat persyaratan pendaftaran maupun pada berkas pengumpulan pasca-seminar. Surat ini mencantumkan identitas mahasiswa, judul penelitian, tanda tangan Dosen Pembimbing I dan II, diketahui oleh Ketua Kelompok Keahlian (KK), serta disetujui oleh Ketua Jurusan Teknik Informatika.",
+    "tautan_dokumen": [
+      {
+        "nama": "Template Surat Pernyataan Riset Dosen Mahasiswa (PDF & DOCX)",
+        "url": "https://drive.google.com/drive/folders/1pE9raWXfPCpCBzNoRYhuhtbi4vH26-QQ"
+      }
+    ]
+  },
+  {
+    "id": "sempro-03",
+    "tahap": "Persiapan Seminar",
+    "kategori": "Persiapan Pelaksanaan Seminar Proposal",
+    "judul": "Dokumen dan Materi yang Harus Disiapkan Sebelum Seminar Proposal",
+    "kata_kunci": [
+      "persiapan sempro",
+      "persiapan seminar proposal",
+      "draft penilaian",
+      "lembar catatan revisi",
+      "ppt presentasi",
+      "form f.09",
+      "form f.10"
+    ],
+    "konten": "Sebelum melaksanakan Seminar Proposal, mahasiswa wajib menyiapkan tiga hal utama: (1) Draft Form Daftar Nilai Seminar Proposal Skripsi/TA (Form F.10) untuk diisi dosen penguji; (2) Form Lembar Catatan Seminar (Form F.09) untuk mencatat masukan, daftar revisi, dan batas waktu revisi dari penguji; serta (3) Slide presentasi (PPT) yang merangkum latar belakang, rumusan masalah, tujuan, metodologi, dan rencana penelitian.",
+    "tautan_dokumen": [
+      {
+        "nama": "Folder Dokumen Persiapan Seminar (Form F.09 Catatan Seminar & Form F.10 Daftar Nilai)",
+        "url": "https://drive.google.com/drive/folders/1haKBqsf0STeqc2KBlN6NbzJyT-pR6vKz"
+      }
+    ]
+  },
+  {
+    "id": "sempro-04",
+    "tahap": "Pelaksanaan Seminar",
+    "kategori": "Penilaian Seminar Proposal",
+    "judul": "Indikator Penilaian dan Batas Kelulusan Seminar Proposal",
+    "kata_kunci": [
+      "penilaian sempro",
+      "bobot nilai",
+      "indikator penilaian",
+      "syarat lulus seminar proposal",
+      "presentasi",
+      "diskusi",
+      "naskah proposal"
+    ],
+    "konten": "Berdasarkan Form Daftar Nilai Seminar Proposal Skripsi/TA (FST-TU-AKM-FR-F.10), penilaian oleh dosen penguji terdiri dari tiga indikator dengan skala 0-100: (1) Presentasi berbobot 25%; (2) Kemampuan Diskusi berbobot 35%; dan (3) Naskah Proposal berbobot 40%. Mahasiswa dinyatakan layak atau lulus Seminar Proposal apabila total nilai akhir mencapai minimal 60.",
+    "tautan_dokumen": [
+      {
+        "nama": "Form F.10 Daftar Nilai Seminar Proposal Skripsi/TA",
+        "url": "https://drive.google.com/drive/folders/1haKBqsf0STeqc2KBlN6NbzJyT-pR6vKz"
+      }
+    ]
+  },
+  {
+    "id": "sempro-05",
+    "tahap": "Pasca-Seminar",
+    "kategori": "Revisi dan Pengumpulan Berkas",
+    "judul": "Alur Revisi dan Pengumpulan Laporan Sementara Pasca Seminar Proposal",
+    "kata_kunci": [
+      "setelah sempro",
+      "revisi sempro",
+      "acc penguji",
+      "lembar pengesahan",
+      "kumpul berkas",
+      "folder google drive",
+      "laporan sementara"
+    ],
+    "konten": "Setelah melaksanakan Seminar Proposal, mahasiswa wajib: (1) Melakukan revisi proposal berdasarkan feedback pada Lembar Catatan Seminar (F.09) dan menyetorkannya kembali kepada dosen penguji hingga mendapatkan ACC; (2) Mengumpulkan seluruh berkas final ke dalam satu folder Google Drive, yaitu: proposal hasil revisi yang sudah di-ACC, Lembar Pengesahan Hasil Seminar Proposal yang telah ditandatangani Penelaah dan Ketua Jurusan, Lembar Nilai (F.10) dan Lembar Catatan Revisi (F.09) yang sudah ditandatangani, serta Surat Pernyataan Riset Dosen-Mahasiswa (jika merupakan penelitian bersama dosen); (3) Mengirimkan tautan folder Google Drive tersebut melalui Form Pengumpulan Laporan Sementara.",
+    "tautan_dokumen": [
+      {
+        "nama": "Template Lembar Pengesahan Hasil Seminar Proposal",
+        "url": "https://drive.google.com/drive/folders/1h1GEWLXtZRZD0GOlDnJM9HGwJiJXOPVt"
+      },
+      {
+        "nama": "Form Pengumpulan Laporan Sementara",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZ_-Z6emQUD_aDuww7ph9nziAbYXhyxlID9T7UahPY-mWGCA/viewform"
+      },
+      {
+        "nama": "Portal Linktree Layanan Mahasiswa IF (@muinnusa)",
+        "url": "https://linktr.ee/muinnusa"
+      }
+    ]
+  },
+  {
+    "id": "sempro-06",
+    "tahap": "Pasca-Seminar",
+    "kategori": "SK Pembimbing dan Bimbingan TA",
+    "judul": "Penerbitan SK Dosen Pembimbing TA dan Pengisian Lembar Bimbingan Skripsi",
+    "kata_kunci": [
+      "sk pembimbing",
+      "sk dosen pembimbing",
+      "mulai bimbingan",
+      "lembar bimbingan",
+      "logbook bimbingan",
+      "form bimbingan skripsi"
+    ],
+    "konten": "Setelah mengumpulkan tautan folder berkas revisi pada Form Pengumpulan Laporan Sementara, mahasiswa menunggu terbitnya SK Dosen Pembimbing Tugas Akhir. Begitu SK keluar, mahasiswa dapat langsung memulai proses bimbingan skripsi secara resmi. Setiap kali selesai melakukan sesi bimbingan, mahasiswa wajib mengisi Form Lembar Bimbingan Skripsi sebagai dokumentasi progres bimbingan.",
+    "tautan_dokumen": [
+      {
+        "nama": "Form Lembar Bimbingan Skripsi",
+        "url": "https://drive.google.com/drive/folders/1h1GEWLXtZRZD0GOlDnJM9HGwJiJXOPVt"
+      },
+      {
+        "nama": "Portal Linktree Layanan Mahasiswa IF (@muinnusa)",
+        "url": "https://linktr.ee/muinnusa"
+      }
+    ]
+  },
+  {
+    "id": "sempro-07",
+    "tahap": "Pra-Seminar & Panduan Umum",
+    "kategori": "Manual dan Formulir Seminar",
+    "judul": "Akses Manual Mahasiswa IF, Persyaratan, dan Formulir Seminar",
+    "kata_kunci": [
+      "manual mahasiswa if",
+      "buku panduan",
+      "persyaratan seminar",
+      "form seminar",
+      "form sidang",
+      "laporan sementara",
+      "linktree jurusan",
+      "portal layanan"
+    ],
+    "konten": "Mahasiswa dapat mengakses dokumen panduan resmi dan formulir terkait Seminar Proposal maupun Sidang melalui portal Linktree resmi Jurusan Teknik Informatika (@muinnusa), khususnya pada menu: (1) Manual bagi Mahasiswa IF; (2) Persyaratan Seminar dan Sidang; (3) Form IbTiTah, Seminar, dan Sidang; serta (4) Pengumpulan Laporan Sementara.",
+    "tautan_dokumen": [
+      {
+        "nama": "Portal Linktree Layanan Mahasiswa IF (@muinnusa)",
+        "url": "https://linktr.ee/muinnusa"
+      }
+    ]
+  },
+  {
+    "id": "sempro-08",
+    "tahap": "Lanjutan (Kolokium, Munaqosah & Kelulusan)",
+    "kategori": "Layanan Akademik dan Sidang Lanjutan",
+    "judul": "Layanan Cek Similarity, Kolokium, IbTiTah, Akademik Fakultas, dan Berkas Ijazah",
+    "kata_kunci": [
+      "cek similarity",
+      "cek plagiarisme",
+      "turnitin",
+      "kolokium",
+      "bimbingan bersama",
+      "ibtitah",
+      "munaqosah",
+      "ijazah",
+      "layanan akademik fakultas"
+    ],
+    "konten": "Untuk tahapan akademik lanjutan setelah proposal hingga kelulusan, portal Linktree (@muinnusa) menyediakan akses ke menu: (1) Pengumpulan Bimbingan Bersama (Kolokium); (2) Cek Similarity Kolokium dan Munaqosah; (3) Pengumpulan Form Penilaian IbTiTah; (4) Layanan Akademik Fakultas; serta (5) Pengumpulan Berkas Persyaratan Ijazah.",
+    "tautan_dokumen": [
+      {
+        "nama": "Portal Linktree Layanan Mahasiswa IF (@muinnusa)",
+        "url": "https://linktr.ee/muinnusa"
+      }
+    ]
+  }
+]
