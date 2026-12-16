@@ -34,7 +34,7 @@ rekomendasi-dosbing-agent/
 │   ├── panduan_sempro.json                  # Dataset panduan & tautan dokumen Sempro
 │   └── embeddings.pt                        # Cache vektor (dibuat otomatis saat run pertama)
 ├── notebooks/
-│   └── UTS_Agentic_AI_Rekomendasi_Dosen.ipynb
+│   └── Eksperimen_IndoSBERT_Retrieval.ipynb
 ├── .env                                     # Konfigurasi API key (tidak di-commit)
 ├── .gitignore
 ├── requirements.txt
