@@ -39,7 +39,7 @@ rekomendasi-dosbing-agent/
 │   └── embeddings.pt                        # Cache vektor (dibuat otomatis saat run pertama)
 ├── notebooks/
 │   └── Eksperimen_IndoSBERT_Retrieval.ipynb
-├── .env                                     # Konfigurasi API key (tidak di-commit)
+├── .env
 ├── .gitignore
 ├── requirements.txt
 └── README.md
