@@ -45,7 +45,7 @@ class DosbingAgent:
             "cari_panduan_sempro": self.retriever.cari_panduan_sempro,
         }
 
-        # Tool calling ditangani manual agar proses pemanggilan bisa dicatat
+        # Tool calling
         self.config = types.GenerateContentConfig(
             system_instruction=SYSTEM_PROMPT,
             tools=list(self.tool_map.values()),
