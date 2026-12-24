@@ -1,6 +1,10 @@
 # Sistem Rekomendasi Dosen Pembimbing & Panduan Seminar Proposal
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://agentdosen.streamlit.app)
+
 Aplikasi berbasis Agentic AI untuk membantu mahasiswa Teknik Informatika dalam mencari rekomendasi dosen pembimbing Tugas Akhir berdasarkan kesesuaian topik riset dan rekam jejak publikasi, serta menyediakan informasi panduan dan formulir Seminar Proposal (Sempro).
+
+**Demo Aplikasi:** [https://agentdosen.streamlit.app](https://agentdosen.streamlit.app)
 
 ## Fitur Utama
 
